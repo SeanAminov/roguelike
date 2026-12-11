@@ -1,0 +1,4 @@
+# The built game
+/rogue
+/rogue.exe
+*.o
